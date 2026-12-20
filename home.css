@@ -588,8 +588,7 @@ body.home header .tools button[aria-label] {
  }
  .home .campaign h1 {font:800 7vw/.98 Arial;letter-spacing:-.035em;margin:0}
  .home .campaign p {font:400 clamp(14px,3.3vw,18px)/1.42 Arial;max-width:25ch;margin:14px 0 20px;text-align:left}
- .home .campaign .btn {display:inline-block;min-height:44px;padding:14px 19px;font:700 14px Arial;letter-spacing:0;text-transform:lowercase;border-radius:0}
- .home .campaign .btn::first-letter {text-transform:uppercase}
+
 }
 
 @media (max-width:700px) {
@@ -742,6 +741,8 @@ html:has(#mobile-menu[open]) {overflow:hidden}
 #mobile-menu .dismiss {background:transparent}
 #mobile-menu .menu-pics span {font-size:clamp(14px,3.55vw,20px)}
 
+ .home .campaign .btn {display:inline-block;min-height:44px;padding:14px 19px;font:700 14px Arial;letter-spacing:0;text-transform:lowercase;border-radius:0}
+ .home .campaign .btn::first-letter {text-transform:uppercase}
 @media (min-width:701px) {
  body.home {--announcement-height:36px}
  body.home > .bar {padding-block:0;line-height:var(--announcement-height)}
@@ -749,9 +750,16 @@ html:has(#mobile-menu[open]) {overflow:hidden}
   aspect-ratio:auto;
   min-height:calc(100vh - var(--announcement-height));
   min-height:calc(100dvh - var(--announcement-height));
-  padding-block:80px 32px;
+  padding:80px 4.5% clamp(32px,8dvh,100px);
+  align-items:end;
+  text-align:left;
  }
- .home .campaign h1 {font-size:min(5vw,10vh)}
+ .home .campaign h1 {font-size:min(5vw,10vh);margin:0}
+ .home .campaign p {
+  font:400 clamp(15px,1.25vw,22px)/1.42 Arial;
+  max-width:min(36ch,42vw);margin:clamp(14px,2vh,24px) 0 clamp(20px,3vh,36px);
+ }
+ .home .campaign .btn {font-size:clamp(14px,1.05vw,18px);padding:1em 1.5em;margin:0}
 }
 
 @media (prefers-reduced-motion:no-preference) {
