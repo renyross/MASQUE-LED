@@ -580,11 +580,11 @@ body.home header .tools button[aria-label] {
  body.home header .tools button[aria-label="Mes favoris"] {right:2%}
  body.home header .france {display:none}
  .home .campaign {
-  aspect-ratio:auto;min-height:max(490px,130vw);padding:90px 4.5% 8vw;
+  aspect-ratio:auto;min-height:100vh;min-height:100dvh;padding:72px 4.5% max(8vw,env(safe-area-inset-bottom));
   align-items:end;justify-items:start;text-align:left;
  }
  .home .campaign::before {
-  background:linear-gradient(0deg,#080408db,transparent 58%),linear-gradient(90deg,#09040870,transparent 75%),url(masque-led-hero.png) 88% center/cover no-repeat;
+  background:linear-gradient(0deg,#080408db,transparent 58%),linear-gradient(90deg,#09040870,transparent 75%),url(masque-led-hero.png) 74% center/cover no-repeat;
  }
  .home .campaign h1 {font:800 7vw/.98 Arial;letter-spacing:-.035em;margin:0}
  .home .campaign p {font:400 clamp(14px,3.3vw,18px)/1.42 Arial;max-width:25ch;margin:14px 0 20px;text-align:left}
